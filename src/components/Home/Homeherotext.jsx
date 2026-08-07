@@ -1,5 +1,5 @@
 import React from 'react'
-import Homevideo from './Homevideo'
+import HomeVideo from './HomeVideo'
 
 const Homeherotext = () => {
     return (
@@ -9,7 +9,7 @@ const Homeherotext = () => {
             </div>
             <div className='uppercase text-[9.5vw] justify-center flex items-start  leading-[8vw]'>all
                 <div className='h-[7.5vw] w-[16vw] mt-3 ml-4 mr-4 rounded-full overflow-hidden relative shrink-0ive shrink-0'>
-                    <Homevideo />
+                    <HomeVideo />
                 </div>
                 things
             </div>
