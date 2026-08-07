@@ -1,8 +1,8 @@
 import React from 'react'
-import Homevideo from '../components/Home/homevideo'
+import Homevideo from '../components/Home/Homevideo'
 import Homevideoo from '../components/Home/HomeVideoo'
-import Homeherotext from '../components/Home/homeherotext'
-import Homebottomtext from '../components/Home/homebottomtext'
+import Homeherotext from '../components/Home/Homeherotext'
+import Homebottomtext from '../components/Home/Homebottomtext'
 
 const home = () => {
   return (
