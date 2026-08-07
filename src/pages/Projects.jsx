@@ -1,5 +1,5 @@
 import React from 'react'
-import ProjectCards from '../components/Home/projects/ProjectCards'
+import ProjectCards from '../components/Home/Projects/ProjectCards'
 import gsap, { ScrollTrigger } from 'gsap/all';
 import { useGSAP } from '@gsap/react';
 
