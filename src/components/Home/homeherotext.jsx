@@ -1,7 +1,7 @@
 import React from 'react'
 import Homevideo from './Homevideo'
 
-const homeherotext = () => {
+const Homeherotext = () => {
     return (
         <div className=' lg:pt-5 pt-80 text-center'>
             <div className='uppercase text-[9.5vw] justify-center flex items-start leading-[8vw]'>
@@ -20,4 +20,4 @@ const homeherotext = () => {
     )
 }
 
-export default homeherotext
+export default Homeherotext

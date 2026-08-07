@@ -3,7 +3,7 @@ import ProjectCards from '../components/Home/projects/ProjectCards'
 import gsap, { ScrollTrigger } from 'gsap/all';
 import { useGSAP } from '@gsap/react';
 
-const projects = () => {
+const Projects = () => {
 
   gsap.registerPlugin(ScrollTrigger)
 
@@ -60,4 +60,4 @@ const projects = () => {
   )
 }
 
-export default projects
+export default Projects

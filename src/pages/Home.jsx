@@ -3,7 +3,7 @@ import Homeherotext from '../components/Home/Homeherotext'
 import Homebottomtext from '../components/Home/Homebottomtext'
 import BackgroundVideo from '../components/Home/BackgroundVideo'
 
-const home = () => {
+const Home = () => {
   return (
     <div>
         <div className='h-screen w-screen fixed'>
@@ -17,5 +17,5 @@ const home = () => {
   )
 }
 
-export default home 
+export default Home 
 
