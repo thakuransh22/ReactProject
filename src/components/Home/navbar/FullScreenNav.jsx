@@ -46,7 +46,7 @@ const FullScreenNav = ({ onClose }) => {
 
     return (
 
-        <div id='fullpage' className="fixed inset-0 z-[9999] text-white bg-white overflow-x-hidden">
+        <div id='fullpage' className="fixed inset-0 z-[9999] text-white bg-white overflow-x-hidden ">
 
             {/* stairs  */}
             <div className='h-screen w-full fixed'>
@@ -81,7 +81,7 @@ const FullScreenNav = ({ onClose }) => {
                 </div>
 
                 {/* links */}
-                <div id='links' className='cursor-pointer py-10 '>
+                <div id='links' className='cursor-pointer py-10 lg:mt-1 mt-50'>
                     <div className='link origin-top relative border-t-1 border-white'>
                         <h1 className='font-[font2] text-[7.5vw] leading-[0.9] pt-1 uppercase text-center'>Projects</h1>
                         <div className='moveLink text-black absolute flex top-0 bg-[#D3FD50]'>

@@ -76,17 +76,17 @@ const agence = () => {
   return (
     <div>
       <div className='section1 py-1'>
-        <div ref={imageDivRef} className='h-[20vw] w-[15vw] bg-red-200 absolute top-50 rounded-3xl overflow-hidden left-116 '>
+        <div ref={imageDivRef} className='lg:h-[20vw] h-[30vw] lg:w-[15vw] w-[20vw] bg-red-200 absolute top-50 rounded-3xl overflow-hidden lg:left-116 left-32'>
           <img ref={imageRef} className='w-full h-full object-cover' src={person1} alt="" />
         </div>
         <div className='font-[font2]  relative'>
-          <div className='mt-[55vh] '>
+          <div className='lg:mt-[55vh] mt-[30vh]'>
             <h1 className='text-[19.5vw] text-center uppercase leading-[15vw] '>
               Soixan7e <br />Douze
             </h1>
           </div>
-          <div className='pl-[50%] '>
-            <p className='text-5xl font-[font2] mt-10'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Notre curiosité nourrit notre créativité. On reste humbles et on dit non aux gros egos, même le vôtre. Une marque est vivante. Elle a des valeurs, une personnalité, une histoire. Si on oublie ça, on peut faire de bons chiffres à court terme, mais on la tue à long terme. C’est pour ça qu’on s’engage à donner de la perspective, pour bâtir des marques influentes.</p>
+          <div className='lg:pl-[50%] pl-[10px] '>
+            <p className='lg:text-5xl font-[font2] mt-10'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Notre curiosité nourrit notre créativité. On reste humbles et on dit non aux gros egos, même le vôtre. Une marque est vivante. Elle a des valeurs, une personnalité, une histoire. Si on oublie ça, on peut faire de bons chiffres à court terme, mais on la tue à long terme. C’est pour ça qu’on s’engage à donner de la perspective, pour bâtir des marques influentes.</p>
           </div>
         </div>
       </div>

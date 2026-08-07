@@ -1,9 +1,9 @@
-import React from 'react'
+import React from 'react';
 
 const Homevideo = () => {
   return (
     <video
-      className="w-full h-full object-cover"
+      className="w-full h-full object-cover rounded-full"
       autoPlay
       loop
       muted
@@ -13,4 +13,4 @@ const Homevideo = () => {
   );
 };
 
-export default Homevideo
+export default Homevideo;

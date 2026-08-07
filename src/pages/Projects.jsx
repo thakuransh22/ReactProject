@@ -7,18 +7,17 @@ const projects = () => {
 
   gsap.registerPlugin(ScrollTrigger)
 
-  useGSAP(function(){
-    gsap.from('.hero',{
-      height:0,
-      stagger:{
-        amount:0.5
+  useGSAP(function () {
+    gsap.from('.hero', {
+      height: 30,
+      stagger: {
+        amount: 0.1,
       },
-      scrollTrigger:{
-        trigger:'.lol',
-        markers:true,
-        start:'top 100%',
-        end:'top -150%',
-        scrub:true
+      scrollTrigger: {
+        trigger: '.lol',
+        start: 'top 100%',
+        end: 'top -150%',
+        scrub: true
 
       }
     })
@@ -39,23 +38,25 @@ const projects = () => {
     },
   ]
   return (
-    <div>
+    <>
+      <div>
 
-      {/* text  */}
-      <div className='pt-[45vh]'>
-        <h2 className='font-[font2] text-[9vw] uppercase'>Projets</h2>
+        {/* text  */}
+        <div className='lg:pt-[45vh] pt-[20vh]'>
+          <h2 className='font-[font2] lg:text-[9vw] text-7xl uppercase'>Projets</h2>
+        </div>
+
+        {/* // section-1  */}
+        <div className='-lg:mt-10 lol lg:mb-50'>
+          {projects.map(function (elem, idx) {
+            return <div key={idx} className='hero w-full lg:h-[500px] h-[500px] mb-4 flex lg:flex-row flex-col lg:gap-4 gap-2'>
+              <ProjectCards image1={elem.image1} image2={elem.image2} />
+            </div>
+          })}
+        </div>
+
       </div>
-
-      {/* // section-1  */}
-      <div className='-mt-10 lol'>
-        {projects.map(function (elem, idx) {
-          return <div key={idx} className='hero w-full h-[850px] mb-4 flex gap-4'>
-            <ProjectCards image1={elem.image1} image2={elem.image2} />
-          </div>
-        })}
-      </div>
-
-    </div>
+    </>
   )
 }
 
