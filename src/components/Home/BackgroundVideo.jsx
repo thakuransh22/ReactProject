@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Homevideo = () => {
+const BackgroundVideo = () => {
   return (
     <video
       className="w-full h-full object-cover"
@@ -13,4 +13,4 @@ const Homevideo = () => {
   );
 };
 
-export default Homevideo;
+export default BackgroundVideo;

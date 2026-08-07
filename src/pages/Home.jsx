@@ -1,14 +1,13 @@
 import React from 'react'
-import Homevideo from '../components/Home/Homevideo'
-import Homevideoo from '../components/Home/HomeVideoo'
 import Homeherotext from '../components/Home/Homeherotext'
 import Homebottomtext from '../components/Home/Homebottomtext'
+import BackgroundVideo from '../components/Home/BackgroundVideo'
 
 const home = () => {
   return (
     <div>
         <div className='h-screen w-screen fixed'>
-            <Homevideoo />
+            <BackgroundVideo />
         </div> 
         <div className='h-screen w-screen relative flex flex-col justify-between overflow-hidden pb-2'>
             <Homeherotext />
@@ -19,3 +18,4 @@ const home = () => {
 }
 
 export default home 
+
