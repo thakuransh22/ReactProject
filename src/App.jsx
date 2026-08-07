@@ -2,8 +2,8 @@ import {Link, Route, Routes } from 'react-router-dom'
 import Home from './pages/Home'
 import Agence from './pages/Agence'
 import Projects from './pages/Projects'
-import Navbar from './components/Home/navbar/Navbar'
-import FullScreenNav from './components/Home/navbar/FullScreenNav'
+import Navbar from './components/Home/Navbar/Navbar'
+import FullScreenNav from './components/Home/Navbar/FullScreenNav'
 import { useState } from 'react'
 const App = () => {
 
