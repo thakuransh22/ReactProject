@@ -1,16 +1,56 @@
-# React + Vite
+# K72 Website Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end recreation of the [K72](https://k72.ca) creative agency website, built with React to practise GSAP animations and scroll effects.
 
-Currently, two official plugins are available:
+**Live demo:** [View the website](YOUR_LIVE_LINK)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Staircase transition between pages
+- Full-screen animated navigation menu
+- Looping background video on the home page, with a video inside the headline
+- Agence page with a pinned image that changes as you scroll
+- Projects page with scroll-driven card animations and hover effects
+- Client-side routing across Home, Agence and Projects
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built With
 
-## Expanding the ESLint configuration
+- [React 19](https://react.dev)
+- [Vite](https://vite.dev)
+- [Tailwind CSS 4](https://tailwindcss.com)
+- [GSAP](https://gsap.com) with ScrollTrigger
+- [React Router](https://reactrouter.com)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+You need [Node.js](https://nodejs.org) 20.19+ or 22.12+.
+
+```bash
+git clone https://github.com/thakuransh22/ReactProject.git
+cd ReactProject
+npm install
+npm run dev
+```
+
+Then open the local address shown in the terminal (usually `http://localhost:5173`).
+
+## Project Structure
+
+```
+assets/            Team photos and icons
+fonts/             Lausanne font files
+public/            Background video
+src/
+  components/Home/ Navbar, hero text, videos, transitions, project cards
+  pages/           Home, Agence, Projects
+  App.jsx          Routes
+  main.jsx         Entry point
+```
+
+## Disclaimer
+
+This is a personal learning project and is not affiliated with K72. The design, logo, images and other brand material belong to their respective owners.
+
+## Author
+
+[thakuransh22](https://github.com/thakuransh22)
