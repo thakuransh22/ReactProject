@@ -2,7 +2,7 @@
 
 A front-end recreation of the [K72](https://k72.ca) creative agency website, built with React to practise GSAP animations and scroll effects.
 
-**Live demo:** [View the website](YOUR_LIVE_LINK)
+**Live demo:** [View the website](https://k72-upb4.onrender.com/)
 
 ## Features
 
